@@ -48,7 +48,7 @@ I am currently working as an engineering intern at Aerogen, a med-tech company t
 - [x] Work Log 8
 - [x] Work Log 9
 - [x] Work Log 10
-- [ ] Work Log 11
+- [x] Work Log 11
 - [ ] Work Log 12
 
 ### Progress Reports
