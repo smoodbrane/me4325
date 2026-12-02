@@ -57,7 +57,7 @@ I am currently working as an engineering intern at Aerogen, a med-tech company t
 - [x] Progress Report 3
 - [x] Progress Report 4
 - [x] Progress Report 5
-- [ ] Progress Report 6
+- [x] Progress Report 6
 
 ### Tasks
 - [x] Task 1
